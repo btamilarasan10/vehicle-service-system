@@ -1,0 +1,11 @@
+.revenue-root {
+  width: 100%;
+  min-width: 0;
+}
+
+.chart-box {
+  width: 100%;
+  min-width: 0;
+  height: 320px;
+  margin-bottom: 24px;
+}
